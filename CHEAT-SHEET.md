@@ -78,6 +78,44 @@ type 2
 
 ## Accusative
 
+The examples show the singular accusative used for a direct object.
+
+- For masculine nouns ending in a consonant, the singular accusative matches the genitive for animate nouns and the nominative for inanimate nouns.
+- For neuter nouns, the singular accusative matches the nominative in both groups.
+
+### animate
+
+| gender    | nominative | accusative in context |
+| --------- | ---------- | --------------------- |
+| masculine | кот        | Я вижу **кота**.      |
+| masculine | брат       | Я вижу **брата**.     |
+| neuter    | животное   | Я вижу **животное**.  |
+| neuter    | существо   | Я вижу **существо**.  |
+
+### inanimate
+
+| gender    | nominative | accusative in context |
+| --------- | ---------- | --------------------- |
+| masculine | стол       | Я вижу **стол**.      |
+| masculine | дом        | Я вижу **дом**.       |
+| neuter    | окно       | Я открываю **окно**.  |
+| neuter    | письмо     | Я читаю **письмо**.   |
+
+In the plural, the accusative matches the genitive for animate nouns (`Я вижу животных`) and the nominative for inanimate nouns (`Я вижу окна`).
+
 ### pronoun
+
+| nominative | accusative |
+| ---------- | ---------- |
+| я          | меня       |
+| ты         | тебя       |
+| вы         | вас        |
+| он         | его        |
+| она        | её         |
+| оно        | его        |
+| мы         | нас        |
+| они        | их         |
+
+The pronoun can refer to either group. In `Я вижу его`, `его` can refer to `кот` or `дом`.
 
 ## Indeclinable Pronoun
